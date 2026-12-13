@@ -10,7 +10,35 @@
 
 ## About WikiMe
 
-WikiMe is a private reader for Wikipedia on Android. It only ever talks to Wikipedia, never shows a web address, can route everything through Tor, and keeps saved articles, history and highlights encrypted on your phone. No account, no adverts, no tracking.
+WikiMe reads Wikipedia and nothing else: it never shows a web address, can send everything through Tor, and keeps saved articles, history and highlights encrypted on your phone.
+
+### Reading
+
+- **A page made for reading:** A large photo header, book-style serif type, the facts box as a tidy card and folding sections.
+- **Five themes:** Auto, Paper, Sepia, Night and Black, with text size, serif or sans, spacing and justify.
+- **Notes and previews:** Tap a note number for its source, long-press a link for a preview card, find in page.
+- **Read aloud:** Your phone's own offline voice reads the article, with lock-screen controls and speed.
+
+### Private by default
+
+- **Only Wikipedia:** Every other site is refused, three times over, and the connection is pinned to Wikipedia's certificates.
+- **Tor switch:** One switch sends everything through Tor. Nothing is sent until Tor has connected.
+- **Encrypted lookups:** Address lookups are encrypted, so the network cannot see which pages you read.
+- **No web addresses:** Links that leave Wikipedia ask first and show only the site's name.
+
+### Yours to keep
+
+- **Saved articles:** Kept with their pictures for reading with no signal, in reading lists you name.
+- **Highlights and notes:** Four colours and your own notes, all in one list.
+- **History your way:** Kept for a day, a week, 30 days, 90 days or always, or switch on private reading.
+- **All encrypted:** Saved articles, pictures, history and highlights are encrypted with a key held in the phone's secure hardware.
+
+### Everywhere
+
+- **44 languages:** Any article in every language that has it, with right-to-left languages laid out properly.
+- **Nearby:** Articles about places around you, on a compass and a list. Off until you agree.
+- **Look up in WikiMe:** Select a word in any app and a summary card slides up.
+- **Widgets, lock and tablets:** Three home screen widgets, an app lock, screenshot blocking and a tablet layout.
 
 ## Download the WikiMe APK
 
