@@ -23,7 +23,7 @@ WikiMe reads Wikipedia and nothing else: it never shows a web address, can send 
 
 - **Only Wikipedia:** Every other site is refused, three times over, and the connection is pinned to Wikipedia's certificates.
 - **Tor switch:** One switch sends everything through Tor. Nothing is sent until Tor has connected.
-- **Encrypted lookups:** Address lookups are encrypted, so the network cannot see which pages you read.
+- **Encrypted lookups:** Address lookups are encrypted wherever the network allows it, and every page comes over a secure connection, so the network cannot see which ones you read.
 - **No web addresses:** Links that leave Wikipedia ask first and show only the site's name.
 
 ### Yours to keep
